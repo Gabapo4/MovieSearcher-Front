@@ -1,0 +1,15 @@
+.carousel {
+  width: 100%;
+  height: auto;
+  margin: 30px 0px 30px 0px;
+}
+
+.carousel img {
+  width: 50%;
+}
+
+.carousel li div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

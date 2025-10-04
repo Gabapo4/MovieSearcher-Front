@@ -1,0 +1,13 @@
+:root {
+  --primary-color: #060726;
+  --secondary-color: #010105;
+}
+
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+body {
+  background-color: #dddeeee;
+}

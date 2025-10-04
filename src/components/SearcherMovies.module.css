@@ -1,0 +1,64 @@
+.searcherMain {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.inputsDivSearch {
+  width: 100%;
+  text-align: center;
+  position: relative;
+}
+
+.inputsDivSearch input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0px 40px 0px;
+  border: 3px solid var(--secondary-color);
+  border-radius: 10px;
+  box-shadow: 0px 5px 10px var(--secondary-color);
+}
+
+.buttonSearch {
+  position: absolute;
+  top: 22%;
+  left: 85%;
+  border: 0px;
+}
+
+.buttonSearch:hover {
+  cursor: pointer;
+}
+
+.searcherMovies {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.searcherMovies > div {
+  border: 3px solid #cccccc;
+  border-radius: 10px;
+  box-shadow: 0px 20px 30px #aaaaaa;
+  background-color: #ffffff;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.searcherMovies > div:hover {
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+
+.searcherMovies h2 {
+  text-transform: capitalize;
+}
+
+.searcherMovies img {
+  width: 100%;
+}

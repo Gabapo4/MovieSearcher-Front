@@ -1,0 +1,15 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+
+# Build y distribuciones
+dist/
+build/
+
+# Archivos de logs
+*.log
+
+# Configuración de CodeSandbox
+.codesandbox/
